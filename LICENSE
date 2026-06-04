@@ -1,0 +1,31 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Riya Shet
+
+The original content of this repository (the README, the written summary, the
+analysis, and the figures created by the author) is licensed under the Creative
+Commons Attribution 4.0 International License.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+  "Bias in Genomic Data: When Diverse Is Not Enough" by Riya Shet,
+  licensed under CC BY 4.0.
+
+------------------------------------------------------------------------------
+THIRD-PARTY MATERIAL (NOT COVERED BY THIS LICENSE)
+
+This license applies only to the author's own work. Figures, tables, and
+quotations reproduced from cited sources remain under their original copyright
+and are included for the purpose of criticism, review, and commentary.
+
+In particular, the UMAP and ancestry-admixture panels in presentation.pdf are
+reproduced from:
+  Bick, A. G., et al. (2024). Genomic data in the All of Us Research Program.
+  Nature, 627(8003), 340-346. https://doi.org/10.1038/s41586-023-06957-x
+and remain © Springer Nature. They are not relicensed under CC BY 4.0.
